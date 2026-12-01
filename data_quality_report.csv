@@ -1,0 +1,5 @@
+Metric,Before Cleaning,After Cleaning
+Total Rows,119390,87222
+Total Columns,32,31
+Missing Values,129425,0
+Duplicate Records,31994,0
